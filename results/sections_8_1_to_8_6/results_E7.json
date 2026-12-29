@@ -1,0 +1,218 @@
+[
+ {
+  "N": 17,
+  "recovery": "interp",
+  "test": "1/(1+25x^2)",
+  "error": 0.00718677695576142
+ },
+ {
+  "N": 17,
+  "recovery": "interp",
+  "test": "|x|^{3/2}",
+  "error": 0.00010313115393351113
+ },
+ {
+  "N": 17,
+  "recovery": "interp",
+  "test": "|x|",
+  "error": 0.0005964684010211774
+ },
+ {
+  "N": 17,
+  "recovery": "filter_1.5n",
+  "test": "1/(1+25x^2)",
+  "error": 0.006759095820546193
+ },
+ {
+  "N": 17,
+  "recovery": "filter_1.5n",
+  "test": "|x|^{3/2}",
+  "error": 9.841860639431266e-05
+ },
+ {
+  "N": 17,
+  "recovery": "filter_1.5n",
+  "test": "|x|",
+  "error": 0.0013850984762771579
+ },
+ {
+  "N": 17,
+  "recovery": "filter_2n",
+  "test": "1/(1+25x^2)",
+  "error": 0.008442002529244666
+ },
+ {
+  "N": 17,
+  "recovery": "filter_2n",
+  "test": "|x|^{3/2}",
+  "error": 0.00011604373561480141
+ },
+ {
+  "N": 17,
+  "recovery": "filter_2n",
+  "test": "|x|",
+  "error": 0.0016543949043791306
+ },
+ {
+  "N": 33,
+  "recovery": "interp",
+  "test": "1/(1+25x^2)",
+  "error": 7.808354969840448e-05
+ },
+ {
+  "N": 33,
+  "recovery": "interp",
+  "test": "|x|^{3/2}",
+  "error": 9.497880346209797e-06
+ },
+ {
+  "N": 33,
+  "recovery": "interp",
+  "test": "|x|",
+  "error": 8.549213540143263e-05
+ },
+ {
+  "N": 33,
+  "recovery": "filter_1.5n",
+  "test": "1/(1+25x^2)",
+  "error": 0.0003617742917819411
+ },
+ {
+  "N": 33,
+  "recovery": "filter_1.5n",
+  "test": "|x|^{3/2}",
+  "error": 6.035496592948775e-06
+ },
+ {
+  "N": 33,
+  "recovery": "filter_1.5n",
+  "test": "|x|",
+  "error": 0.00016191565304030098
+ },
+ {
+  "N": 33,
+  "recovery": "filter_2n",
+  "test": "1/(1+25x^2)",
+  "error": 0.0009446314841609627
+ },
+ {
+  "N": 33,
+  "recovery": "filter_2n",
+  "test": "|x|^{3/2}",
+  "error": 7.765345037102911e-06
+ },
+ {
+  "N": 33,
+  "recovery": "filter_2n",
+  "test": "|x|",
+  "error": 0.00021145284929696695
+ },
+ {
+  "N": 65,
+  "recovery": "interp",
+  "test": "1/(1+25x^2)",
+  "error": 4.9602199334031205e-08
+ },
+ {
+  "N": 65,
+  "recovery": "interp",
+  "test": "|x|^{3/2}",
+  "error": 8.41322472799888e-07
+ },
+ {
+  "N": 65,
+  "recovery": "interp",
+  "test": "|x|",
+  "error": 1.1364833219729142e-05
+ },
+ {
+  "N": 65,
+  "recovery": "filter_1.5n",
+  "test": "1/(1+25x^2)",
+  "error": 1.973007618616407e-06
+ },
+ {
+  "N": 65,
+  "recovery": "filter_1.5n",
+  "test": "|x|^{3/2}",
+  "error": 3.9392092465728723e-07
+ },
+ {
+  "N": 65,
+  "recovery": "filter_1.5n",
+  "test": "|x|",
+  "error": 2.017200367820937e-05
+ },
+ {
+  "N": 65,
+  "recovery": "filter_2n",
+  "test": "1/(1+25x^2)",
+  "error": 1.2475559266478253e-05
+ },
+ {
+  "N": 65,
+  "recovery": "filter_2n",
+  "test": "|x|^{3/2}",
+  "error": 4.9732838874883e-07
+ },
+ {
+  "N": 65,
+  "recovery": "filter_2n",
+  "test": "|x|",
+  "error": 2.6593813519715237e-05
+ },
+ {
+  "N": 129,
+  "recovery": "interp",
+  "test": "1/(1+25x^2)",
+  "error": 7.394779233393933e-14
+ },
+ {
+  "N": 129,
+  "recovery": "interp",
+  "test": "|x|^{3/2}",
+  "error": 7.374009758365219e-08
+ },
+ {
+  "N": 129,
+  "recovery": "interp",
+  "test": "|x|",
+  "error": 1.46032159398235e-06
+ },
+ {
+  "N": 129,
+  "recovery": "filter_1.5n",
+  "test": "1/(1+25x^2)",
+  "error": 1.1262227261887858e-10
+ },
+ {
+  "N": 129,
+  "recovery": "filter_1.5n",
+  "test": "|x|^{3/2}",
+  "error": 2.4741500959102325e-08
+ },
+ {
+  "N": 129,
+  "recovery": "filter_1.5n",
+  "test": "|x|",
+  "error": 2.4849877335308967e-06
+ },
+ {
+  "N": 129,
+  "recovery": "filter_2n",
+  "test": "1/(1+25x^2)",
+  "error": 6.1740948742450286e-09
+ },
+ {
+  "N": 129,
+  "recovery": "filter_2n",
+  "test": "|x|^{3/2}",
+  "error": 3.135804116372043e-08
+ },
+ {
+  "N": 129,
+  "recovery": "filter_2n",
+  "test": "|x|",
+  "error": 3.3295555296186663e-06
+ }
+]

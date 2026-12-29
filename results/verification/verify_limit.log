@@ -1,0 +1,36 @@
+--- (c) coefficients a_j of f_alpha: a_j j^beta / T_j(0)  ->  -B_alpha
+alpha=1.0  -B=-1.27324   ratios at j=50..1600: -1.27682 -1.27413 -1.27346 -1.27330 -1.27325 -1.27324   odd j max |a_j|=3.2e-17
+alpha=1.5  -B=-1.19683   ratios at j=50..1600: -1.20209 -1.19814 -1.19715 -1.19691 -1.19685 -1.19683   odd j max |a_j|=2.5e-17
+--- (b) N^beta*(G_t(E f)-G_t f)(x) vs -D_alpha K_tau(x,0), sup-norm and relative profile difference (original scaling)
+alpha=1.0 tau=1e-03 interp | pred norm 14.6738 | N=65: 15.5192 (rel diff 5.76e-02) | N=129: 14.9011 (rel diff 1.55e-02) | N=257: 14.7295 (rel diff 3.79e-03) | N=513: 14.6877 (rel diff 9.46e-04)
+alpha=1.0 tau=1e-03 f15    | pred norm 14.6738 | N=65: 15.1086 (rel diff 7.04e-02) | N=129: 15.1376 (rel diff 3.16e-02) | N=257: 14.8453 (rel diff 1.17e-02) | N=513: 14.7452 (rel diff 4.86e-03)
+alpha=1.0 tau=1e-03 vp     | pred norm 14.6738 | N=65: 13.5669 (rel diff 1.29e-01) | N=129: 15.1074 (rel diff 2.95e-02) | N=257: 14.8453 (rel diff 1.17e-02) | N=513: 14.7452 (rel diff 4.86e-03)
+alpha=1.0 tau=1e-02 interp | pred norm 4.6403 | N=65: 4.6696 (rel diff 6.33e-03) | N=129: 4.6476 (rel diff 1.59e-03) | N=257: 4.6421 (rel diff 3.99e-04) | N=513: 4.6407 (rel diff 1.00e-04)
+alpha=1.0 tau=1e-02 f15    | pred norm 4.6403 | N=65: 4.8177 (rel diff 3.82e-02) | N=129: 4.7207 (rel diff 1.73e-02) | N=257: 4.6785 (rel diff 8.23e-03) | N=513: 4.6589 (rel diff 4.01e-03)
+alpha=1.0 tau=1e-02 vp     | pred norm 4.6403 | N=65: 4.8176 (rel diff 3.82e-02) | N=129: 4.7207 (rel diff 1.73e-02) | N=257: 4.6785 (rel diff 8.23e-03) | N=513: 4.6589 (rel diff 4.01e-03)
+alpha=1.0 tau=1e-01 interp | pred norm 1.4673 | N=65: 1.4687 (rel diff 9.77e-04) | N=129: 1.4676 (rel diff 2.48e-04) | N=257: 1.4673 (rel diff 6.23e-05) | N=513: 1.4673 (rel diff 1.56e-05)
+alpha=1.0 tau=1e-01 f15    | pred norm 1.4673 | N=65: 1.5150 (rel diff 3.25e-02) | N=129: 1.4906 (rel diff 1.59e-02) | N=257: 1.4788 (rel diff 7.89e-03) | N=513: 1.4730 (rel diff 3.93e-03)
+alpha=1.0 tau=1e-01 vp     | pred norm 1.4673 | N=65: 1.5150 (rel diff 3.25e-02) | N=129: 1.4906 (rel diff 1.59e-02) | N=257: 1.4788 (rel diff 7.89e-03) | N=513: 1.4730 (rel diff 3.93e-03)
+alpha=1.5 tau=1e-03 interp | pred norm 7.9540 | N=65: 8.8140 (rel diff 1.08e-01) | N=129: 8.1709 (rel diff 2.73e-02) | N=257: 8.0068 (rel diff 6.63e-03) | N=513: 7.9672 (rel diff 1.65e-03)
+alpha=1.5 tau=1e-03 f15    | pred norm 7.9540 | N=65: 8.3626 (rel diff 1.04e-01) | N=129: 8.3341 (rel diff 4.78e-02) | N=257: 8.0856 (rel diff 1.65e-02) | N=513: 8.0062 (rel diff 6.55e-03)
+alpha=1.5 tau=1e-03 vp     | pred norm 7.9540 | N=65: 6.7854 (rel diff 2.19e-01) | N=129: 8.3014 (rel diff 4.37e-02) | N=257: 8.0856 (rel diff 1.65e-02) | N=513: 8.0062 (rel diff 6.55e-03)
+alpha=1.5 tau=1e-02 interp | pred norm 2.5153 | N=65: 2.5432 (rel diff 1.11e-02) | N=129: 2.5223 (rel diff 2.78e-03) | N=257: 2.5170 (rel diff 6.97e-04) | N=513: 2.5157 (rel diff 1.75e-04)
+alpha=1.5 tau=1e-02 f15    | pred norm 2.5153 | N=65: 2.6447 (rel diff 5.14e-02) | N=129: 2.5719 (rel diff 2.25e-02) | N=257: 2.5417 (rel diff 1.05e-02) | N=513: 2.5280 (rel diff 5.07e-03)
+alpha=1.5 tau=1e-02 vp     | pred norm 2.5153 | N=65: 2.6446 (rel diff 5.14e-02) | N=129: 2.5719 (rel diff 2.25e-02) | N=257: 2.5417 (rel diff 1.05e-02) | N=513: 2.5280 (rel diff 5.07e-03)
+alpha=1.5 tau=1e-01 interp | pred norm 0.7953 | N=65: 0.7967 (rel diff 1.74e-03) | N=129: 0.7957 (rel diff 4.40e-04) | N=257: 0.7954 (rel diff 1.11e-04) | N=513: 0.7954 (rel diff 2.73e-05)
+alpha=1.5 tau=1e-01 f15    | pred norm 0.7953 | N=65: 0.8282 (rel diff 4.14e-02) | N=129: 0.8113 (rel diff 2.01e-02) | N=257: 0.8032 (rel diff 9.91e-03) | N=513: 0.7992 (rel diff 4.92e-03)
+alpha=1.5 tau=1e-01 vp     | pred norm 0.7953 | N=65: 0.8282 (rel diff 4.14e-02) | N=129: 0.8113 (rel diff 2.01e-02) | N=257: 0.8032 (rel diff 9.91e-03) | N=513: 0.7992 (rel diff 4.92e-03)
+--- even-N control (interpolation, tau=0.01): constant changes (alias signs (-1)^i)
+N= 64  sup|N^2 err|=2.3467  rel diff to odd-N prediction 1.506  (alternating-zeta factor eta/zeta=0.5000)
+N=128  sup|N^2 err|=2.3267  rel diff to odd-N prediction 1.501  (alternating-zeta factor eta/zeta=0.5000)
+N=256  sup|N^2 err|=2.3218  rel diff to odd-N prediction 1.500  (alternating-zeta factor eta/zeta=0.5000)
+N=512  sup|N^2 err|=2.3205  rel diff to odd-N prediction 1.500  (alternating-zeta factor eta/zeta=0.5000)
+--- (3) ratio  err / (A n^-beta (1+tau^-p))  for p=1 (old) and p=1/2 (new), VP and interpolation; A=sup j^beta|a_j|
+abs1 tau 0.0001 | old (1+tau^-1): max 0.002  min 0.000 | new (1+tau^-1/2): max 0.188  min 0.008
+abs1 tau 0.001 | old (1+tau^-1): max 0.006  min 0.001 | new (1+tau^-1/2): max 0.183  min 0.020
+abs1 tau 0.01 | old (1+tau^-1): max 0.018  min 0.003 | new (1+tau^-1/2): max 0.166  min 0.032
+abs1 tau 0.1 | old (1+tau^-1): max 0.052  min 0.013 | new (1+tau^-1/2): max 0.139  min 0.035
+abs32 tau 0.0001 | old (1+tau^-1): max 0.001  min 0.000 | new (1+tau^-1/2): max 0.057  min 0.002
+abs32 tau 0.001 | old (1+tau^-1): max 0.002  min 0.000 | new (1+tau^-1/2): max 0.056  min 0.006
+abs32 tau 0.01 | old (1+tau^-1): max 0.005  min 0.001 | new (1+tau^-1/2): max 0.049  min 0.006
+abs32 tau 0.1 | old (1+tau^-1): max 0.015  min 0.003 | new (1+tau^-1/2): max 0.041  min 0.007

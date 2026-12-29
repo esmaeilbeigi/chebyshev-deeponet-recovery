@@ -1,0 +1,7 @@
+Environment in which all stored results were produced and re-checked:
+  Python 3.12.3, NumPy 2.5.4 (scipy-openblas), SciPy 1.18.1, Matplotlib 3.11.2
+  Linux, one CPU core (BLAS threads = 1), double precision
+The independent check in independent_check/ was run by its author with Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0
+(see independent_check/README.txt) and re-run here with the versions above.
+
+Table 1 records (res_main.jsonl) and the independent repetition of the 32 heat runs: Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, one BLAS thread per worker (co-author).

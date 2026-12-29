@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Code and data for: Chebyshev Sampling and Recovery for DeepONets on Continuous Inputs"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Esmaeilbeigi
+    given-names: Mohsen
+  - family-names: Izzo
+    given-names: Stefano
+  - family-names: Cuomo
+    given-names: Salvatore
+  - family-names: Piccialli
+    given-names: Francesco

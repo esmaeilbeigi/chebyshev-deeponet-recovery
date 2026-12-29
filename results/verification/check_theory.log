@@ -1,0 +1,7 @@
+abs1 sup_j j^(a+1)|a_j| = 2.5222268998636164  (j in 1..1500)
+   interp sup_j|e_j| = 6.08e-03 1.65e-03 4.34e-04 1.11e-04 2.81e-05  slope -1.98 (expect -2.0)
+   vp sup_j|e_j| = 5.11e-03 1.25e-03 3.11e-04 7.77e-05 1.94e-05  slope -2.05 (expect -2.0)
+abs32 sup_j j^(a+1)|a_j| = 4.624772109648738  (j in 1..1500)
+   interp sup_j|e_j| = 1.11e-03 2.19e-04 4.12e-05 7.54e-06 1.36e-06  slope -2.47 (expect -2.5)
+   vp sup_j|e_j| = 1.22e-03 2.09e-04 3.66e-05 6.46e-06 1.14e-06  slope -2.56 (expect -2.5)
+max_k |<phi_k,e>|/((k+1) sup|e_j|) = 0.6455236112109288  at k= 1

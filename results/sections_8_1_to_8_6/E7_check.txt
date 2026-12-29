@@ -1,0 +1,1 @@
+E7 reconstruction check against Table (tab:E7): 36 entries; 35 agree to the printed two digits; maximum relative difference 4.0% (the entry N=129, interpolation, u=1/(1+25x^2): 7.4e-14 against 7.5e-14, at the rounding level).

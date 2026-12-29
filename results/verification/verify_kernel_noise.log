@@ -1,0 +1,18 @@
+--- (1) max_x sum_j |M_j(x)|  vs tau
+tau=0.0001  max_x sum|M_j| = 56.9133   *sqrt(tau)=0.5691   (tail j>=J-100 max |M_j| = 1.9e-09)
+tau=0.001  max_x sum|M_j| = 18.3289   *sqrt(tau)=0.5796   (tail j>=J-100 max |M_j| = 1.9e-10)
+tau=0.01  max_x sum|M_j| = 6.1180   *sqrt(tau)=0.6118   (tail j>=J-100 max |M_j| = 1.9e-11)
+tau=0.1  max_x sum|M_j| = 2.1671   *sqrt(tau)=0.6853   (tail j>=J-100 max |M_j| = 1.9e-12)
+tau=1  max_x sum|M_j| = 0.1881   *sqrt(tau)=0.1881   (tail j>=J-100 max |M_j| = 2.1e-13)
+log-log slope over tau in [1e-4,1e-1]: -0.473 (expected -0.5)
+--- (2) noise lower-bound proximity
+tau=0.01 N= 17 | interp n=16: Lam-||G1||=2.30e-02  bound=7.62e-01  ok=True | f15 n=10: Lam-||G1||=6.59e-02  bound=4.91e+00  ok=True | vp n=8: Lam-||G1||=8.78e-02  bound=8.09e+00  ok=True
+tau=0.01 N= 33 | interp n=32: Lam-||G1||=6.69e-06  bound=2.82e-03  ok=True | f15 n=21: Lam-||G1||=5.46e-04  bound=1.10e-01  ok=True | vp n=16: Lam-||G1||=3.02e-03  bound=7.62e-01  ok=True
+tau=0.01 N= 65 | interp n=64: Lam-||G1||=-8.88e-16  bound=3.61e-04  ok=True | f15 n=42: Lam-||G1||=1.25e-09  bound=1.26e-03  ok=True | vp n=32: Lam-||G1||=6.00e-07  bound=2.82e-03  ok=True
+tau=0.01 N=129 | interp n=128: Lam-||G1||=-6.66e-16  bound=4.56e-05  ok=True | f15 n=85: Lam-||G1||=-4.44e-16  bound=1.55e-04  ok=True | vp n=64: Lam-||G1||=-5.55e-16  bound=3.61e-04  ok=True
+tau=0.1 N= 17 | interp n=16: Lam-||G1||=-5.55e-16  bound=2.17e-03  ok=True | f15 n=10: Lam-||G1||=1.01e-04  bound=9.30e-03  ok=True | vp n=8: Lam-||G1||=7.98e-05  bound=2.97e-02  ok=True
+tau=0.1 N= 33 | interp n=32: Lam-||G1||=-6.66e-16  bound=2.83e-04  ok=True | f15 n=21: Lam-||G1||=5.43e-06  bound=9.80e-04  ok=True | vp n=16: Lam-||G1||=8.37e-06  bound=2.17e-03  ok=True
+tau=0.1 N= 65 | interp n=64: Lam-||G1||=-4.44e-16  bound=3.61e-05  ok=True | f15 n=42: Lam-||G1||=3.36e-07  bound=1.26e-04  ok=True | vp n=32: Lam-||G1||=5.23e-07  bound=2.83e-04  ok=True
+tau=0.1 N=129 | interp n=128: Lam-||G1||=-5.55e-16  bound=4.56e-06  ok=True | f15 n=85: Lam-||G1||=2.06e-08  bound=1.55e-05  ok=True | vp n=64: Lam-||G1||=3.27e-08  bound=3.61e-05  ok=True
+interp N=33 tau=.01: max|W formula - W direct| = 3.33e-16  sum_i W_i = G_t 1 ok: True
+vp N=33 tau=.01: max|W formula - W direct| = 3.33e-16  sum_i W_i = G_t 1 ok: True
