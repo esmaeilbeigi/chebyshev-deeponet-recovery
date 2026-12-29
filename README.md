@@ -96,7 +96,7 @@ All suprema are maxima over finite grids and therefore numerical estimates, not 
 `noise_amplification.csv`: `N`, `recovery`, `t`, `s = sqrt(kappa t) N`, `Lambda_N(t)`.
 
 ## Suggested data availability statement
-"The code, the unrounded numerical results and the figure files of Section 8.7 are available at [repository and DOI to be inserted]. The package includes an independent re-computation of the deterministic quantities and instructions to reproduce all results."
+"The code, the unrounded numerical results and the figure files of Section 8.7 are available at (https://github.com/esmaeilbeigi/chebyshev-deeponet-recovery/tree/main). The package includes an independent re-computation of the deterministic quantities and instructions to reproduce all results."
 
 ## Notes and items to be completed by the authors before deposit
 * `exp_equal_sensors.py` (E7, Table 4 and Figure 5) was **reconstructed** while preparing this package from the description in Section 8.6, because the original script was not among the files available; it uses the encoders of `core.py` and the filter of Proposition 2.5, and reproduces 35 of the 36 published table entries to the printed two digits and the remaining one (7.4e-14 against 7.5e-14, rounding level) to 1.4%; maximum relative difference over all entries 4.0% (`results/sections_8_1_to_8_6/E7_check.txt`). If the original script exists, replace it and re-run the comparison. Figure 5 in `figures/` is the original file of the authors, not the output of this script.
